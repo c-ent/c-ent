@@ -1,6 +1,6 @@
 # Hi, I'm Elher
 
-I'm a full-stack developer who builds web apps with AI features that people can check. My recent work is in TypeScript and Python: search over private data, agents with strict limits, and databases that keep each customer's data apart.
+I'm a full stack AI engineer who builds web apps with AI features that people can check. My recent work is in TypeScript and Python: search over private data, agents with strict limits, and databases that keep each customer's data apart.
 
 See more on [my portfolio](https://c-ent.dev/).
 
